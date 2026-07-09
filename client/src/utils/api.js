@@ -1,5 +1,5 @@
 // API Request Wrapper Helper
-const BASE_URL = ''; // Proxied via Vite config to avoid CORS issue in local dev
+const BASE_URL = 'https://navbharat-seva.onrender.com'; // Proxied via Vite config to avoid CORS issue in local dev
 
 // Retrieves the stored token
 const getToken = () => localStorage.getItem('token');
