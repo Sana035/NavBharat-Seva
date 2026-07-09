@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --color-saffron-50: #fff7ed;
+  --color-saffron-100: #ffedd5;
+  --color-saffron-500: #ff9933;
+  --color-saffron-600: #ea580c;
+  --color-saffron-700: #c2410c;
+  
+  --color-navy-50: #f0f4f8;
+  --color-navy-800: #0c1a30;
+  --color-navy-900: #000080;
+  --color-navy-950: #00004d;
+  
+  --color-dark-bg: #090d16;
+  --color-dark-card: #111827;
+  --color-dark-border: #1f2937;
+}
+
+/* Custom laser scan animation for AI photo processing */
+@keyframes laser-scan {
+  0% {
+    top: 0%;
+    opacity: 0.8;
+  }
+  50% {
+    top: 100%;
+    opacity: 1;
+    filter: drop-shadow(0 0 10px #ff9933);
+  }
+  100% {
+    top: 0%;
+    opacity: 0.8;
+  }
+}
+
+.animate-laser {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, #ff9933, #ffffff, #ff9933, transparent);
+  box-shadow: 0 0 12px 2px #ff9933;
+  animation: laser-scan 2.5s infinite linear;
+}
+
+/* Custom UI enhancements */
+body {
+  font-family: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #1f2937;
+  border-radius: 4px;
+}
+.light ::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+/* Glowing text effects */
+.glow-saffron {
+  text-shadow: 0 0 15px rgba(255, 153, 51, 0.4);
+}
+
+.glow-navy {
+  text-shadow: 0 0 15px rgba(0, 0, 128, 0.4);
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.light .glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+}

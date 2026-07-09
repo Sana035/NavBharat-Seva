@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "f336c8c5-0ffb-488e-856d-8b041220420a",
+    "name": "Test Citizen",
+    "email": "test_1783511672785@navbharat.in",
+    "password": "$2a$10$VnszbWFOt1JQZ9BSRzdrIu1qGqCWWdeQZ9/Jkypo8vfOSxN.ephX.",
+    "role": "citizen",
+    "createdAt": "2026-07-08T11:54:32.891Z"
+  },
+  {
+    "_id": "3fa2b2cc-bcd9-4cb9-ac68-203140a24c11",
+    "name": "Rajesh Kumar",
+    "email": "citizen@navbharat.in",
+    "password": "$2a$10$yxXAJ8UF8ddGzpfmfPc6geE/7fdUdZ2NVpXT/xgwiZZSCQMhiO3dy",
+    "role": "citizen",
+    "createdAt": "2026-07-09T10:35:26.284Z"
+  },
+  {
+    "_id": "16931d86-5b8b-4d82-80a7-64cc1f3c59e5",
+    "name": "Inspector Sharma",
+    "email": "authority@navbharat.in",
+    "password": "$2a$10$yxXAJ8UF8ddGzpfmfPc6geE/7fdUdZ2NVpXT/xgwiZZSCQMhiO3dy",
+    "role": "authority",
+    "createdAt": "2026-07-09T10:35:26.294Z"
+  },
+  {
+    "_id": "1ceab534-0c9a-415f-9570-5278d20e4e21",
+    "name": "President Gupta",
+    "email": "rwa@navbharat.in",
+    "password": "$2a$10$yxXAJ8UF8ddGzpfmfPc6geE/7fdUdZ2NVpXT/xgwiZZSCQMhiO3dy",
+    "role": "rwa",
+    "createdAt": "2026-07-09T10:35:26.299Z"
+  },
+  {
+    "_id": "a075da93-afdc-4c1e-ab0a-a514735678d3",
+    "name": "sana",
+    "email": "test@123gmail.com",
+    "password": "$2a$10$h9UGNaKtgv/OjvTAUJn1sOComb9FNxO..KlmPTfTANcawCH6SDEay",
+    "role": "citizen",
+    "createdAt": "2026-07-09T10:49:50.693Z"
+  }
+]
